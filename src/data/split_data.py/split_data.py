@@ -7,7 +7,7 @@ from sklearn.model_selection import train_test_split
 
 # ================= 配置路径 =================
 # 获取当前脚本所在目录的绝对路径，方便跨平台运行
-BASE_DIR = r'D:\graduation\skin-lesion-seg'
+BASE_DIR = r'D:\graduation\skin-lesion-git add .seg'
 RAW_IMG_DIR = os.path.join(BASE_DIR, 'data', 'raw', 'images')
 RAW_MASK_DIR = os.path.join(BASE_DIR, 'data', 'raw', 'masks')
 SPLIT_DIR = os.path.join(BASE_DIR, 'data', 'splits')

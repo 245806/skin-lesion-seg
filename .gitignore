@@ -1,0 +1,6 @@
+data/raw/
+data/raw/images/
+data/raw/masks/
+*.jpg
+*.png
+*.txt
